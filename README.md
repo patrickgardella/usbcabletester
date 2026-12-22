@@ -144,7 +144,7 @@ _Verified_ with cable
 
 * Some USB 2.0 A to USB-C
 
-Provides power to both ends of the cable and is capable of data.
+Provides power to both ends of the cable and is capable of data. Flipping the USB-C plug gives the pattern in Converters 2.
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
@@ -167,7 +167,7 @@ _Verified_ with cable
 
 * Some USB 2.0 A to USB-C
 
-Provides power to both ends of the cable and is capable of data.
+Provides power to both ends of the cable and is capable of data. This is the same cable as Converters 1, with the USB-C plug flipped. D+ and D- move from pinrow B to pinrow A.
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
