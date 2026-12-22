@@ -794,8 +794,10 @@
                     return "Data and power cable (USB 2.0). Often USB-A to USB-C.";
                 } else if (sum === 9869577) {
                     return "Data and power cable (USB 2.0). Often USB-A to USB-C.";
-                } else if (sum === 16383999) {
-                    return "Likely a full-featured USB-C 3.0 cable providing charging, high speed data, audio and voice.";
+                } else if (sum === 10000761 || sum === 10393881) {
+                    return "Data and power cable (USB 2.0). Often USB-C to USB-C.";
+                } else if (sum === 16383999 || sum === 16777119) {
+                    return "Likely a full-featured USB-C to USB-C cable (USB 3.0 or later). Supports charging, high speed data, and audio/video.";
                 } else if (sum === 16777215) {
                     return "All pins are connected. This is not a valid USB cable configuration.";
                 } else {

@@ -144,7 +144,7 @@ _Verified_ with cable
 
 * Some USB 2.0 A to USB-C
 
-Provides power to both ends of the cable and is capable of data.
+Provides power to both ends of the cable and is capable of data. Flipping the USB-C plug gives the pattern in Converters 2.
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
@@ -167,7 +167,7 @@ _Verified_ with cable
 
 * Some USB 2.0 A to USB-C
 
-Provides power to both ends of the cable and is capable of data.
+Provides power to both ends of the cable and is capable of data. This is the same cable as Converters 1, with the USB-C plug flipped. D+ and D- move from pinrow B to pinrow A.
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
@@ -183,6 +183,52 @@ Provides power to both ends of the cable and is capable of data.
 | B10 |RX-| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A3 | TX1- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
 | B11 |RX+| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A2 | TX1+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
 | B12 |GND| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A1 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+
+_Verified_ with cable
+
+#### Charging and Data - USB-C to USB-C 1
+
+* Some USB-C to USB-C (USB 2.0)
+
+Provides power and USB 2.0 data. Reversing one end of the cable gives the pattern in USB-C to USB-C 2.
+
+| Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
+|---|----|---|---|---|---|----|
+| B1 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A12 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B2 | TX2+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A11 | RX2+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B3 | TX2- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A10 | RX2- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B4 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A9 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B5 | CC2 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A8 | SBU1 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B6 | D+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A7 | D- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B7 | D- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A6 | D+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B8 | SBU2 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A5 | CC1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B9 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A4 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B10 | RX- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A3 | TX1- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B11 | RX+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A2 | TX1+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B12 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A1 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+
+_Verified_ with cable
+
+#### Charging and Data - USB-C to USB-C 2
+
+* Some USB-C to USB-C (USB 2.0)
+
+The same cable as USB-C to USB-C 1, with one end reversed. D+ and D- move from pinrow A to pinrow B.
+
+| Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
+|---|----|---|---|---|---|----|
+| B1 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A12 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B2 | TX2+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A11 | RX2+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B3 | TX2- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A10 | RX2- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B4 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A9 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B5 | CC2 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A8 | SBU1 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B6 | D+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A7 | D- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B7 | D- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A6 | D+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B8 | SBU2 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A5 | CC1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B9 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A4 | VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B10 | RX- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A3 | TX1- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B11 | RX+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A2 | TX1+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B12 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A1 | GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
 
 _Verified_ with cable
 
@@ -208,7 +254,7 @@ _Verified_ with cable
 
 _Not_ Verified with cable
 
-#### Charging, High Speed Data, Audio and Voice
+#### Charging, High Speed Data, Audio and Video 1
 
 * Many USB-C 3.0
 
@@ -221,6 +267,29 @@ _Not_ Verified with cable
 | B5 |CC2 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A8 |SBU1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
 | B6 | D+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A7 | D-  | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
 | B7 | D- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A6 | D+  | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B8 |SBU2| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg)| &nbsp; | A5 | CC1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B9 |VBUS| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A4 |VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B10 |RX-| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg)| &nbsp; | A3 |TX1- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B11 |RX+| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg)| &nbsp; | A2 |TX1+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B12 |GND| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A1 |GND  | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+
+_Not_ Verified with cable
+
+#### Charging, High Speed Data, Audio and Video 2
+
+* Many USB-C 3.0
+
+Expected pattern for the same cable as Audio and Video 1, with one end reversed. D+ and D- move from pinrow B to pinrow A.
+
+| Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
+|---|----|---|---|---|---|----|
+| B1 |GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A12 |GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B2 |TX2+| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A11 |RX2+| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B3 |TX2-| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A10 |RX2-| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B4 |VBUS| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A9  |VBUS| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B5 |CC2 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A8 |SBU1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B6 | D+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A7 | D-  | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B7 | D- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A6 | D+  | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
 | B8 |SBU2| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg)| &nbsp; | A5 | CC1 | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
 | B9 |VBUS| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A4 |VBUS | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
 | B10 |RX-| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg)| &nbsp; | A3 |TX1- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
@@ -250,7 +319,7 @@ _Verified_ with cable
 
 #### Apple Lightning (USB-C to Lightning)
 
-The Shield LED is also lit. B6 (D+) is lit, but dim.
+The Shield LED is also lit. B6 (D+) is lit, but dim. Reversing either end does not change the pattern.
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
