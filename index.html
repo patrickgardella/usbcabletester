@@ -273,7 +273,7 @@
                     A8
                 </div>
                 <div class="col col-1" align="center">
-                    SUB1
+                    SBU1
                 </div>
                 <div class="col col-1" align="center">
                     <div class="form-check form-switch form-switch-md">
@@ -473,7 +473,7 @@
                     A3
                 </div>
                 <div class="col col-1" align="center">
-                    TX1+
+                    TX1-
                 </div>
                 <div class="col col-1" align="center">
                     <div class="form-check form-switch form-switch-md">
@@ -776,20 +776,30 @@
                 // Define interpretation messages based on sum values
                 if (sum === 0) {
                     return "No pins selected.";
+                } else if (sum === 105) {
+                    return "Likely a data and power cable (USB 1.1 - 2.0). Often USB micro B or mini B to USB type A cable.";
                 } else if (sum === 257) {
                     return "Power only cable (USB 1.1 - 2.0). Often USB micro B to USB type A cable.";
                 } else if (sum === 353) {
-                    return "Data and power cable (USB 1.1 - 2.0). Often USB micro B to USB type A cable.";
+                    return "Data and power cable (USB 1.1 - 2.0). Often USB micro B to USB type A cable, or a USB-A to Apple Lightning cable.";
                 } else if (sum === 2145) {
-                    return "Data only cable. Often USB type B to USB type A cable, or an Apple Lightning cable.";
+                    return "Data only cable. Often USB type B to USB type A cable.";
+                } else if (sum === 393505) {
+                    return "Data and power cable (USB 2.0). Often a USB-C to Apple Lightning cable.";
                 } else if (sum === 9476361) {
                     return "Power only cable. Often USB-A to USB-C.";
+                } else if (sum === 9468287) {
+                    return "Likely a charging and high speed data cable (USB 3.0). Often USB 3.0 type A or micro B, or USB-C.";
+                } else if (sum === 9476457) {
+                    return "Data and power cable (USB 2.0). Often USB-A to USB-C.";
                 } else if (sum === 9869577) {
-                    return "USB-C to USB-C cable providing USB 2.0 data speeds and charging.";
+                    return "Data and power cable (USB 2.0). Often USB-A to USB-C.";
+                } else if (sum === 16383999) {
+                    return "Likely a full-featured USB-C 3.0 cable providing charging, high speed data, audio and voice.";
                 } else if (sum === 16777215) {
                     return "All pins are connected. This is not a valid USB cable configuration.";
                 } else {
-                    return "Cable may have connection issues. Check pin configuration.";
+                    return "Pin pattern not recognized. Double-check the switches match your tester; it may be a cable type not listed here, or a cable with a connection issue.";
                 }
             }
 

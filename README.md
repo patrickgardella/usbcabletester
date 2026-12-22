@@ -229,7 +229,7 @@ _Not_ Verified with cable
 
 _Not_ Verified with cable
 
-#### Apple Lightning
+#### Apple Lightning (USB-A to Lightning)
 
 | Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
 |---|----|---|---|---|---|----|
@@ -247,3 +247,24 @@ _Not_ Verified with cable
 | B12 |GND| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A1 | GND | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
 
 _Verified_ with cable
+
+#### Apple Lightning (USB-C to Lightning)
+
+The Shield LED is also lit. B6 (D+) is lit, but dim.
+
+| Pinrow B | Name | LED |   | Pinrow A | Name | LED   | 
+|---|----|---|---|---|---|----|
+| B1 |GND | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A12 |GND | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B2 |TX2+| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A11 | RX2+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B3 |TX2-| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A10 | RX2- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B4 |VBUS| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A9 | VBUS | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B5 |CC2 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A8 | SBU1 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B6 | D+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A7 | D- | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B7 | D- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A6 | D+ | ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) |
+| B8 |SBU2| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A5 | CC1 | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B9 |VBUS| ![ON](https://placehold.co/20x10/FF4B33/FF4B33.svg) | &nbsp; | A4 | VBUS | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B10 |RX-| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A3 | TX1- | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B11 |RX+| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A2 | TX1+ | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+| B12 |GND| ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) | &nbsp; | A1 | GND | ![OFF](https://placehold.co/20x10/D3D3D3/D3D3D3.svg) |
+
+_Verified_ with two cables, including an official Apple cable
